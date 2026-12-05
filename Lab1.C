@@ -78,7 +78,7 @@ int main() {
     monitor.is_ready = 0;
     monitor.shared_pointer = NULL;
 
-    printf("--- Старт работы монитора ---\n\n");
+    printf("Старт работы монитора\n\n");
 
     pthread_create(&prod_tid, NULL, producer_thread, NULL);
     pthread_create(&cons_tid, NULL, consumer_thread, NULL);
@@ -89,6 +89,6 @@ int main() {
     pthread_mutex_destroy(&monitor.mutex);
     pthread_cond_destroy(&monitor.cond);
 
-    printf("--- Все события успешно обработаны ---\n");
+    printf("Все события успешно обработаны\n");
     return 0;
 }
